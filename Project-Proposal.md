@@ -1,1 +1,0 @@
-# An online study platform for children in need
