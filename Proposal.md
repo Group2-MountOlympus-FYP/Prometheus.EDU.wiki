@@ -39,7 +39,7 @@ Consequently, Agape needs a versatile yet user-friendly solution that not only o
 
 - **Community Support through MetisHub**: **MetisHub** will serve as the primary forum for discussions, where learners can post questions, exchange ideas, and receive timely assistance. Additionally, they can reach out directly to partnering NGOs for help regarding study-related hurdles, such as financial constraints or access to learning materials.
 
-- **AI-Powered Assistance with AthenaTutor**: Leveraging LangChain for RAG, **AthenaTutor** will reference approved course content to provide quick and accurate answers to learners’ questions. This minimizes the need for constant human intervention while maintaining consistent, fact-checked responses.
+- **AI-Powered Assistance with AthenaTutor**: Leveraging retrieval-augmented generation techniques, **AthenaTutor** will reference approved course content to provide quick and accurate answers to learners’ questions. This minimizes the need for constant human intervention while maintaining consistent, fact-checked responses.
 
 - **Robust and Scalable Architecture**: By adopting React and Next.js for the frontend and Flask for the backend, we ensure a flexible, modular design that can be deployed on a variety of infrastructures. Prisma will handle database interactions efficiently, and cloud-based solutions can be leveraged to scale as usage grows.
 
