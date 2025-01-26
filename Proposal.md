@@ -20,14 +20,14 @@
 
 ### Key Technologies:
 
-- **Frontend**: Built using React and Next.js for a modern, responsive user experience.
-- **Backend**: Developed with Flask, providing a lightweight and efficient server-side framework.
-- **Database/ORM**: Prisma for structured database interactions and seamless integration with the project’s data model.
-- **AI/Chatbot**: LangChain to implement the RAG-based AI tutor and manage AI-related workflows.
+- **Frontend**: Built using `React` and `Next.js` for a modern, responsive user experience.
+- **Backend**: Developed with `Flask`, providing a lightweight and efficient server-side framework.
+- **Database/ORM**: `Prisma` for structured database interactions and seamless integration with the project’s data model.
+- **AI/Chatbot**: `LangChain` to implement the RAG-based AI tutor and manage AI-related workflows.
 
 ## Problem Statement
 
-Despite ongoing global efforts, many young people still face significant barriers to quality education—ranging from geographical restrictions and gender-based prohibitions to poverty and inadequate local infrastructure. Agape, in pursuit of its mission to deliver educational equity, has discovered that existing platforms either do not cater to the specific constraints of these learners or lack the interactive support and guidance necessary for sustained learning success.
+Despite ongoing global efforts, many young people still face significant barriers to quality education—ranging from geographical restrictions and gender-based prohibitions to poverty and inadequate local infrastructure. **Agape**, in pursuit of its mission to deliver educational equity, has discovered that existing platforms either do not cater to the specific constraints of these learners or lack the interactive support and guidance necessary for sustained learning success.
 
 Consequently, Agape needs a versatile yet user-friendly solution that not only offers structured course content but also provides real-time support from both educators and an AI-based assistant. This platform must be designed to accommodate various limitations in internet connectivity and device usage, ensuring inclusivity and effectiveness for learners from diverse backgrounds.
 
@@ -39,23 +39,23 @@ Consequently, Agape needs a versatile yet user-friendly solution that not only o
 
 - **Community Support through MetisHub**: **MetisHub** will serve as the primary forum for discussions, where learners can post questions, exchange ideas, and receive timely assistance. Additionally, they can reach out directly to partnering NGOs for help regarding study-related hurdles, such as financial constraints or access to learning materials.
 
-- **AI-Powered Assistance with AthenaTutor**: Leveraging retrieval-augmented generation techniques, **AthenaTutor** will reference approved course content to provide quick and accurate answers to learners’ questions. This minimizes the need for constant human intervention while maintaining consistent, fact-checked responses.
+- **AI-Powered Assistance with AthenaTutor**: Leveraging RAG techniques, **AthenaTutor** will reference approved course content to provide quick and accurate answers to learners’ questions. This minimizes the need for constant human intervention while maintaining consistent, fact-checked responses.
 
-- **Robust and Scalable Architecture**: By adopting React and Next.js for the frontend and Flask for the backend, we ensure a flexible, modular design that can be deployed on a variety of infrastructures. Prisma will handle database interactions efficiently, and cloud-based solutions can be leveraged to scale as usage grows.
+- **Robust and Scalable Architecture**: By adopting `React` and `Next.js` for the frontend and Flask for the backend, we ensure a flexible, modular design that can be deployed on a variety of infrastructures. `Prisma` will handle database interactions efficiently, and cloud-based solutions can be leveraged to scale as usage grows.
 
 Through **Prometheus.EDU**, **MountOlympus** will deliver an end-to-end educational ecosystem that breaks barriers to access, fosters community collaboration, and leverages cutting-edge AI to support learners across the globe.
 
 ## Technical Approach
 
-This project uses React and Next.js for the client side, allowing us to create a responsive, modern web application with server-side rendering and SEO optimization. The back end is built with Flask, chosen for its simplicity and flexibility. Both front and back ends are designed to work together through a clear API structure, ensuring smooth data flow and user interactions.
+This project uses `React` and `Next.js` for the client side, allowing us to create a responsive, modern web application with server-side rendering and SEO optimization. The back end is built with `Flask`, chosen for its simplicity and flexibility. Both frontend and backend are designed to work together through a clear API structure, ensuring smooth data flow and user interactions.
 
-Deployment is automated through GitHub Actions. Pushing changes to the main branch triggers a pipeline that runs tests, builds the application, and deploys it to the UCD-provided virtual machine. Flask runs behind a WSGI server like Gunicorn, and Nginx handles reverse proxying to route traffic effectively.
+Deployment is automated through GitHub Actions. Pushing changes to the main branch triggers a pipeline that runs tests, builds the application, and deploys it to the UCD-provided virtual machine. `Flask` runs behind a WSGI server like `Gunicorn`, and `Nginx` handles reverse proxying to route traffic effectively.
 
-Testing involves both unit and integration tests. Jest and React Testing Library handle front-end unit tests, while pytest and unittest cover the back end. Integration tests are performed with tools like Cypress, simulating user scenarios end-to-end. CI/CD processes ensure that all tests are run before deployment. Code coverage and performance metrics, such as API response times, are tracked to maintain application quality and reliability.
+Testing involves both unit and integration tests. `Jest` and `React Testing Library` handle frontend unit tests, while `pytest` and `unittest` cover the backend. Integration tests are performed with tools like `Cypress`, simulating user scenarios end-to-end. CI/CD processes ensure that all tests are run before deployment. Code coverage and performance metrics, such as API response times, are tracked to maintain application quality and reliability.
 
 ## Project Objectives
 
-Our project addresses critical global issues through its design and implementation. Ethics is embedded in the development process, ensuring the platform prioritizes inclusivity, accessibility, and fairness in its features and AI functionalities, providing equal opportunities for all learners. To mitigate bias, we curate diverse educational content and adjusted our AI tutor by adding materials that represent various cultures, languages, and perspectives to its knowledge base, fostering an unbiased learning environment. The platform aligns with Sustainability by promoting UN SDG 4 (Quality Education) and SDG 10 (Reduced Inequalities), striving to reduce barriers to education for marginalized groups, including women and children in underserved regions. Its social impact is profound, empowering young people in regions like Afghanistan and Africa with the tools to learn and grow, ultimately contributing to community development and economic opportunities. Lastly, privacy and data protection are safeguarded through robust measures like encryption, compliance with global data protection standards (e.g., GDPR), and minimal data collection, ensuring users' information remains secure and confidential.
+By incorporating culturally sensitive content, diverse data sets for AI training, and stringent data-handling protocols, our projects uphold high ethical standards and mitigate potential biases. They contribute significantly to **UN Sustainable Development Goals 4 (Quality Education)**, **5 (Gender Equality)**, and **10 (Reduced Inequalities)** by offering free and equitable access to learning resources. The platform’s design fosters social impact by connecting underserved communities with global educators and support networks, thereby extending educational opportunities to those most in need. Additionally, advanced encryption and strict data governance measures protect user privacy, ensuring that personal information is handled responsibly and securely.
 
 ## Team Qualifications
 
