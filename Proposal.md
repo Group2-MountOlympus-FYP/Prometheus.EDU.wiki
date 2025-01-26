@@ -2,28 +2,10 @@
 
 ## Executive Summary
 
-### Introduction
-
-**Prometheus.EDU** is a comprehensive online education platform designed to provide equitable learning opportunities for underprivileged or restricted communities. Commissioned by the charity NGO **Agape**, the platform includes an online course service called *NousTube* and a community forum named *MetisHub*, both of which facilitate learning, collaboration, and direct support.
-
-### Customer
-
-**Agape**, a global charity non-governmental organization focused on improving access to education in underserved regions, is our primary customer. Agape seeks an intuitive, scalable platform that can deliver high-quality educational resources and interactive learning tools to learners who may otherwise be unable to access formal schooling.
-
-### Products and Services
-
-**Prometheus.EDU** involves the following key modules:
-
-- **NousTube**: An online video course service where users can watch educational content, take notes, and keep track of their progress.
-- **MetisHub**: A discussion forum that allows learners to ask questions about course material, engage with peers, and seek assistance from participating NGOs if they face obstacles in their studies.
-- **AthenaTutor**: An integrated Retrieval-Augmented Generation (RAG) chatbot within MetisHub that answers learners’ questions by referencing the available course materials.
-
-### Key Technologies:
-
-- **Frontend**: Built using `React` and `Next.js` for a modern, responsive user experience.
-- **Backend**: Developed with `Flask`, providing a lightweight and efficient server-side framework.
-- **Database/ORM**: `Prisma` for structured database interactions and seamless integration with the project’s data model.
-- **AI/Chatbot**: `LangChain` to implement the RAG-based AI tutor and manage AI-related workflows.
+- **Introduction**: **Prometheus.EDU** is a comprehensive online education platform designed to provide equitable learning opportunities for underprivileged or restricted communities. Commissioned by the charity NGO **Agape**, the platform includes an online course service called *NousTube* and a community forum named *MetisHub*, both of which facilitate learning, collaboration, and direct support.
+- **Customer**: **Agape**, a global charity non-governmental organization focused on improving access to education in underserved regions, is our primary customer. Agape seeks an intuitive, scalable platform that can deliver high-quality educational resources and interactive learning tools to learners who may otherwise be unable to access formal schooling.
+- **Products and Services**: **Prometheus.EDU** three key components: *NousTube*, *MetisHub*, and *AthenaTutor*. *NousTube* is an online video course service where users can watch educational content, take notes, and keep track of their progress. *MetisHub* is a discussion forum that allows learners to ask questions about course material, engage with peers, and seek assistance from participating NGOs if they face obstacles in their studies. *AthenaTutor* is an integrated Retrieval-Augmented Generation (RAG) chatbot within MetisHub that answers learners’ questions by referencing the available course materials.
+- **Key Technologies**: The platform is built using `React` and `Next.js` for the frontend, `Flask` for the backend, `Prisma` for database interactions, and `LangChain` for the AI chatbot.
 
 ## Problem Statement
 
