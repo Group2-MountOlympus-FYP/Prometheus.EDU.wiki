@@ -1,4 +1,4 @@
-# Project Proposal of Prometheus.EDU
+# Project Proposal for Prometheus.EDU
 
 ## Executive Summary
 
