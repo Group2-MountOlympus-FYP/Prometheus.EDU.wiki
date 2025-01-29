@@ -53,6 +53,6 @@ The core technical team of **MountOlympus Software Company** is listed below (in
 
 ## Project Schedule & Deliverables
 ### Gantt Chart
-![image](https://github.com/user-attachments/assets/b83e4287-7689-45ff-9419-b3b2da331a83)
+![image](https://github.com/user-attachments/assets/bf17cb13-6053-486d-b398-f3edbe592496)
 [Full Chart link](https://t0fkmmoz1yc.feishu.cn/docx/K2FhdWS4porz1qxcqz7c1a7qnuh?from=from_copylink)
 
