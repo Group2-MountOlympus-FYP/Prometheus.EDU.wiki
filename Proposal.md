@@ -1,11 +1,11 @@
-# Project Proposal for Prometheus.EDU
+# Project Proposal: Prometheus.EDU
 
 ## Executive Summary
 
-- **Introduction**: **Prometheus.EDU** is a comprehensive online education platform designed to provide equitable learning opportunities for underprivileged or restricted communities. Commissioned by the charity NGO **Agape**, the platform includes an online course service called *NousTube* and a community forum named *MetisHub*, both of which facilitate learning, collaboration, and direct support.
+- **Introduction**: **Prometheus.EDU** is a comprehensive online education platform designed to provide equitable learning opportunities for underprivileged or restricted communities. Commissioned by the charity NGO **Agape**, the platform includes an online course service and a community forum, both of which facilitate learning, collaboration, and direct support.
 - **Customer**: **Agape**, a global charity non-governmental organization focused on improving access to education in underserved regions, is our primary customer. Agape seeks an intuitive, scalable platform that can deliver high-quality educational resources and interactive learning tools to learners who may otherwise be unable to access formal schooling.
 - **Products and Services**: **Prometheus.EDU** three key components: *NousTube*, *MetisHub*, and *AthenaTutor*. *NousTube* is an online video course service where users can watch educational content, take notes, and keep track of their progress. *MetisHub* is a discussion forum that allows learners to ask questions about course material, engage with peers, and seek assistance from participating NGOs if they face obstacles in their studies. *AthenaTutor* is an integrated Retrieval-Augmented Generation (RAG) chatbot within MetisHub that answers learners’ questions by referencing the available course materials.
-- **Key Technologies**: The platform is built using `React` and `Next.js` for the frontend, `Flask` for the backend, `Prisma` for database interactions, and `LangChain` for the AI chatbot.
+- **Key Technologies**: The platform is built using `React` and `Next.js` for the frontend, `Flask` for the backend, `MySQL` and `Prisma` for database interactions, and `LangChain` for the AI chatbot.
 
 ## Problem Statement
 
@@ -17,13 +17,13 @@ Consequently, Agape needs a versatile yet user-friendly solution that not only o
 
 **MountOlympus Software Company** will develop **Prometheus.EDU**, a unified learning platform combining video courses, peer interaction, and AI-powered guidance. **Prometheus.EDU** will contain the following functionalities that address Agape's needs:
 
-- **Structured Learning via NousTube**: Educational videos and lectures will be curated and hosted on the a module called **NousTube**, with features for taking notes and tracking course completion. The user-friendly interface ensures compatibility with mobile devices and low-bandwidth environments.
+- **Structured Learning via NousTube**: Educational videos and lectures will be curated and hosted on the a module called *NousTube*, with features for taking notes and tracking course completion. The user-friendly interface ensures compatibility with mobile devices and low-bandwidth environments.
 
-- **Community Support through MetisHub**: **MetisHub** will serve as the primary forum for discussions, where learners can post questions, exchange ideas, and receive timely assistance. Additionally, they can reach out directly to partnering NGOs for help regarding study-related hurdles, such as financial constraints or access to learning materials.
+- **Community Support through MetisHub**: *MetisHub* will serve as the primary forum for discussions, where learners can post questions, exchange ideas, and receive timely assistance. Additionally, they can reach out directly to partnering NGOs for help regarding study-related hurdles, such as financial constraints or access to learning materials.
 
-- **AI-Powered Assistance with AthenaTutor**: Leveraging RAG techniques, **AthenaTutor** will reference approved course content to provide quick and accurate answers to learners’ questions. This minimizes the need for constant human intervention while maintaining consistent, fact-checked responses.
+- **AI-Powered Assistance with AthenaTutor**: Leveraging RAG techniques, *AthenaTutor* will reference approved course content to provide quick and accurate answers to learners’ questions. This minimizes the need for constant human intervention while maintaining consistent, fact-checked responses.
 
-- **Robust and Scalable Architecture**: By adopting `React` and `Next.js` for the frontend and Flask for the backend, we ensure a flexible, modular design that can be deployed on a variety of infrastructures. `Prisma` will handle database interactions efficiently, and cloud-based solutions can be leveraged to scale as usage grows.
+- **Robust and Scalable Architecture**: By adopting `React` and `Next.js` for the frontend and Flask for the backend, we ensure a flexible, modular design that can be deployed on a variety of infrastructures. `MySQL` and `Prisma` will handle database interactions efficiently, and cloud-based solutions can be leveraged to scale as usage grows.
 
 Through **Prometheus.EDU**, **MountOlympus** will deliver an end-to-end educational ecosystem that breaks barriers to access, fosters community collaboration, and leverages cutting-edge AI to support learners across the globe.
 
@@ -54,5 +54,5 @@ The core technical team of **MountOlympus Software Company** is listed below (in
 ## Project Schedule & Deliverables
 ### Gantt Chart
 ![image](https://github.com/user-attachments/assets/bf17cb13-6053-486d-b398-f3edbe592496)
-[Full Chart link](https://t0fkmmoz1yc.feishu.cn/docx/K2FhdWS4porz1qxcqz7c1a7qnuh?from=from_copylink)
 
+Click [this link](https://t0fkmmoz1yc.feishu.cn/docx/K2FhdWS4porz1qxcqz7c1a7qnuh?from=from_copylink) to see the full chart.
