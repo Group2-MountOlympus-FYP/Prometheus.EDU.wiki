@@ -1,0 +1,4 @@
+- `/athena/generate`：使用RAG管线来生成答案
+- `/athena/generate_without_rag`：直接问大语言模型，而不经过RAG管线
+- `/athena/retrieve_documents_only`：只使用RAG管线的信息检索，而不向大语言模型提问
+- `/athena/generate_report`：调用RAG管线回答问题，然后按照特定的格式生成一份PDF报告
